@@ -1,0 +1,11 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg fill="#000000" width="256px" height="256px" viewBox="0 0 24.00 24.00" id="air-conditioner-temperature-plus" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.048"/>
+<g id="SVGRepo_iconCarrier">
+<path id="secondary" d="M21,12v8a1,1,0,0,1-1,1H17V18a1,1,0,0,0-1-1H8a1,1,0,0,0-1,1v3H4a1,1,0,0,1-1-1V12a1,1,0,0,1,1-1H6.17a3,3,0,0,0,5.66,0H20A1,1,0,0,1,21,12Z" style="fill: #2ca9bc; stroke-width:1.2;"/>
+<path id="primary" d="M12,11h8a1,1,0,0,1,1,1v8a1,1,0,0,1-1,1H4a1,1,0,0,1-1-1V12a1,1,0,0,1,1-1H6" style="fill: none; stroke: #000000; stroke-linecap: round; stroke-linejoin: round; stroke-width:1.2;"/>
+<path id="primary-2" data-name="primary" d="M17,21H7V18a1,1,0,0,1,1-1h8a1,1,0,0,1,1,1ZM12,10a3,3,0,0,1-5.95.53A3,3,0,0,1,7,7.78V5A2,2,0,0,1,9,3H9a2,2,0,0,1,2,2V7.78A3,3,0,0,1,12,10Zm3-4h4M17,4V8" style="fill: none; stroke: #000000; stroke-linecap: round; stroke-linejoin: round; stroke-width:1.2;"/>
+</g>
+</svg>
